@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "tAUyg|-LO[7XxRTVb@]P",
+     "id": "#b4]{1H`_UJaG!X^W69}",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "e}j-z$wqi;KnM]Y4.?7)",
+        "id": "fHBCklt5H-++*KCq,ZlT",
         "data": "{\"en-US\": \"be a robot\", \"da-DK\": \"vær en robot\", \"de-DE\": \"sei ein roboter\", \"nl-NL\": \"wees een robot\", \"fr-FR\": \"sois un robot\", \"es-ES\": \"sé un robot\", \"it-IT\": \"sii un robot\", \"pt-BR\": \"seja um robô\", \"pt-PT\": \"sê um robô\", \"ca-ES\": \"sigues un robot\", \"gl-ES\": \"sé un robot\", \"eu-ES\": \"izan robot bat\"}",
         "fields": {
          "TEXT": "be a robot"
@@ -42,7 +42,7 @@
       "DO": {
        "block": {
         "type": "emkay_face",
-        "id": "]e`G#!2cEp5,;`khy-Ba",
+        "id": "j76x.H~5SUY-yQevzVdA",
         "fields": {
          "FACE": "robot",
          "COLOURS": "ember"
@@ -50,14 +50,14 @@
         "next": {
          "block": {
           "type": "emkay_sound",
-          "id": "6~A*dj`Pp_]-s|j_5dZc",
+          "id": "P38[ZsYhN1R89=,[GlSz",
           "fields": {
            "SOUND": "level_up"
           },
           "next": {
            "block": {
             "type": "emkay_say",
-            "id": "ItIPmdnV)n1=fmg.xTC]",
+            "id": "nELe0B:ooQClK_g#9ytm",
             "data": "{\"en-US\": \"Beep boop. I am a robot now.\", \"da-DK\": \"Bip bop. Nu er jeg en robot.\", \"de-DE\": \"Piep piep. Jetzt bin ich ein Roboter.\", \"nl-NL\": \"Piep boep. Nu ben ik een robot.\", \"fr-FR\": \"Bip bip. Maintenant, je suis un robot.\", \"es-ES\": \"Bip bup. Ahora soy un robot.\", \"it-IT\": \"Bip bop. Adesso sono un robot.\", \"pt-BR\": \"Bip bop. Agora sou um robô.\", \"pt-PT\": \"Bip bop. Agora sou um robô.\", \"ca-ES\": \"Bip bop. Ara soc un robot.\", \"gl-ES\": \"Bip bop. Agora son un robot.\", \"eu-ES\": \"Bip bop. Orain robot bat naiz.\"}",
             "fields": {
              "TEXT": "Beep boop. I am a robot now."
@@ -72,14 +72,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "5.3=%b:0opB!u{x7~PyR",
+     "id": "@bGVS|a[WypSR`/9X/Y[",
      "x": 30,
      "y": 250,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "_2$$xM#CV-v[_/-n`(tv",
+        "id": "0IE7cQVzk(RTm+weoq/}",
         "data": "{\"en-US\": \"be yourself\", \"da-DK\": \"vær dig selv\", \"de-DE\": \"sei du selbst\", \"nl-NL\": \"wees jezelf\", \"fr-FR\": \"sois toi-même\", \"es-ES\": \"sé tú mismo\", \"it-IT\": \"sii te stesso\", \"pt-BR\": \"seja você mesmo\", \"pt-PT\": \"sê tu próprio\", \"ca-ES\": \"sigues tu mateix\", \"gl-ES\": \"sé ti mesmo\", \"eu-ES\": \"izan zu zeu\"}",
         "fields": {
          "TEXT": "be yourself"
@@ -89,11 +89,11 @@
       "DO": {
        "block": {
         "type": "emkay_own_face",
-        "id": "DmK6?o8C?uf{/dd^V=0#",
+        "id": "wX%-A5]WfI*r#-Uy~2c#",
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "EZr(?^8pQ=7/YL?_YcBR",
+          "id": "!M)m^ry0o(Uc5%:ni]Wm",
           "data": "{\"en-US\": \"Ah, that's better.\", \"da-DK\": \"Ah, sådan.\", \"de-DE\": \"Ah, schon besser.\", \"nl-NL\": \"Ah, zo is het beter.\", \"fr-FR\": \"Ah, c'est mieux.\", \"es-ES\": \"Ah, mucho mejor.\", \"it-IT\": \"Ah, così va meglio.\", \"pt-BR\": \"Ah, bem melhor.\", \"pt-PT\": \"Ah, assim está melhor.\", \"ca-ES\": \"Ah, molt millor.\", \"gl-ES\": \"Ah, moito mellor.\", \"eu-ES\": \"Ah, hobeto.\"}",
           "fields": {
            "TEXT": "Ah, that's better."
@@ -106,14 +106,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "0S~eAq{im~2S3Sd^}:j|",
+     "id": "HA4D8*D`Wx@o5(jg969F",
      "x": 480,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "TrH%!D/EolzBaXU{urQF",
+        "id": "`a?E.YS42or*1.g^I_o%",
         "data": "{\"en-US\": \"show me a star\", \"da-DK\": \"vis mig en stjerne\", \"de-DE\": \"zeig mir einen stern\", \"nl-NL\": \"laat een ster zien\", \"fr-FR\": \"montre-moi une étoile\", \"es-ES\": \"enséñame una estrella\", \"it-IT\": \"mostrami una stella\", \"pt-BR\": \"me mostre uma estrela\", \"pt-PT\": \"mostra-me uma estrela\", \"ca-ES\": \"mostra'm una estrella\", \"gl-ES\": \"amósame unha estrela\", \"eu-ES\": \"erakutsi izar bat\"}",
         "fields": {
          "TEXT": "show me a star"
@@ -123,21 +123,21 @@
       "DO": {
        "block": {
         "type": "emkay_show_emoji",
-        "id": "BdZi.*[L5qIYC:HD.#5o",
+        "id": "3ue67Q}M:U)#.EAg3PbL",
         "fields": {
          "EMOJI": "⭐"
         },
         "next": {
          "block": {
           "type": "emkay_sound",
-          "id": "F+_/N2C*fT6!|:0FjS]w",
+          "id": "iK]}-5v!{Pw7O=jDSq$*",
           "fields": {
            "SOUND": "magic"
           },
           "next": {
            "block": {
             "type": "emkay_say",
-            "id": "urX-/;xsIpaKsa-l~f)!",
+            "id": "*.Ae/VwF:4J]b^eJz*OG",
             "data": "{\"en-US\": \"Look!\", \"da-DK\": \"Se!\", \"de-DE\": \"Schau!\", \"nl-NL\": \"Kijk!\", \"fr-FR\": \"Regarde !\", \"es-ES\": \"¡Mira!\", \"it-IT\": \"Guarda!\", \"pt-BR\": \"Olha!\", \"pt-PT\": \"Olha!\", \"ca-ES\": \"Mira!\", \"gl-ES\": \"Mira!\", \"eu-ES\": \"Begira!\"}",
             "fields": {
              "TEXT": "Look!"
@@ -145,12 +145,12 @@
             "next": {
              "block": {
               "type": "emkay_wait",
-              "id": "qY4x4SxaB;#@b~zA5!HS",
+              "id": "2UdWBRzYSTf9??HJq4pf",
               "inputs": {
                "SECS": {
                 "block": {
                  "type": "math_number",
-                 "id": "i93d^WT-c%0-/Ei)YkT)",
+                 "id": "FUtSU@%djh$`n*E9ogsp",
                  "fields": {
                   "NUM": 3
                  }
@@ -160,7 +160,7 @@
               "next": {
                "block": {
                 "type": "emkay_clear_screen",
-                "id": "7QRx_z1TGR2moKT-@}bs"
+                "id": "iz?@^}I6oR7eT(G*.}Ou"
                }
               }
              }
