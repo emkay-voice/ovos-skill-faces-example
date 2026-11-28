@@ -1,0 +1,3 @@
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sei ein roboter","lang":"de-DE","intent_label":"be_a_robot.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"zeig mir einen stern","lang":"de-DE","intent_label":"show_me_a_star.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sei du selbst","lang":"de-DE","intent_label":"be_yourself.intent"}
