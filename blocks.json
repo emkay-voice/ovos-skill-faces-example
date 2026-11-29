@@ -2,7 +2,7 @@
  "emkayBlocks": 1,
  "title": "Faces and pictures",
  "author": "emkay-voice",
- "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen.",
+ "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it.",
  "langs": [
   "en-US",
   "da-DK",
@@ -147,6 +147,45 @@
                }
               }
              }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_when_said",
+     "x": 480,
+     "y": 330,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "data": "{\"en-US\": \"take a picture of me\", \"da-DK\": \"tag et billede af mig\", \"de-DE\": \"mach ein foto von mir\", \"nl-NL\": \"maak een foto van mij\", \"fr-FR\": \"prends une photo de moi\", \"es-ES\": \"hazme una foto\", \"it-IT\": \"fammi una foto\", \"pt-BR\": \"tire uma foto minha\", \"pt-PT\": \"tira-me uma fotografia\", \"ca-ES\": \"fes-me una foto\", \"gl-ES\": \"sácame unha foto\", \"eu-ES\": \"atera iezadazu argazki bat\"}",
+        "fields": {
+         "TEXT": "take a picture of me"
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "emkay_say",
+        "data": "{\"en-US\": \"Smile!\", \"da-DK\": \"Smil!\", \"de-DE\": \"Lächeln!\", \"nl-NL\": \"Lachen!\", \"fr-FR\": \"Souris !\", \"es-ES\": \"¡Sonríe!\", \"it-IT\": \"Sorridi!\", \"pt-BR\": \"Sorria!\", \"pt-PT\": \"Sorri!\", \"ca-ES\": \"Somriu!\", \"gl-ES\": \"Sorrí!\", \"eu-ES\": \"Irribarre egin!\"}",
+        "fields": {
+         "TEXT": "Smile!"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_camera_show",
+          "next": {
+           "block": {
+            "type": "emkay_say",
+            "data": "{\"en-US\": \"There you are!\", \"da-DK\": \"Der er du!\", \"de-DE\": \"Da bist du!\", \"nl-NL\": \"Daar ben je!\", \"fr-FR\": \"Te voilà !\", \"es-ES\": \"¡Ahí estás!\", \"it-IT\": \"Eccoti!\", \"pt-BR\": \"Aí está você!\", \"pt-PT\": \"Aí estás tu!\", \"ca-ES\": \"Aquí estàs!\", \"gl-ES\": \"Aí estás!\", \"eu-ES\": \"Hor zaude!\"}",
+            "fields": {
+             "TEXT": "There you are!"
             }
            }
           }

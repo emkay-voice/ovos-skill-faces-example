@@ -1,3 +1,4 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"izan robot bat","lang":"eu-ES","intent_label":"be_a_robot.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"erakutsi izar bat","lang":"eu-ES","intent_label":"show_me_a_star.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"izan zu zeu","lang":"eu-ES","intent_label":"be_yourself.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"atera iezadazu argazki bat","lang":"eu-ES","intent_label":"take_a_picture_of_me.intent"}

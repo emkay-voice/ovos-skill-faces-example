@@ -61,6 +61,18 @@ def _own_face(skill):
         del skill._face_before
 
 
+def _camera_show(skill):
+    """Take a picture with the device's camera and show it on the screen."""
+    from ovos_bus_client.message import Message
+    answer = skill.bus.wait_for_response(Message("ovos.phal.camera.get"), "ovos.phal.camera.get.response", timeout=15)
+    frame = answer.data.get("b64_frame") if answer else None
+    if frame:
+        # as gui.show_image does – which only takes a file or an http address, not a data: URI
+        skill.gui["image"], skill.gui["title"], skill.gui["caption"] = f"data:image/jpeg;base64,{frame}", None, None
+        skill.gui["fill"], skill.gui["background_color"] = "PreserveAspectFit", None
+        skill.gui.show_page("SYSTEM_ImageFrame", override_idle=30)
+
+
 class FacesAndPicturesSkill(OVOSSkill):
     @intent_handler("be_a_robot.intent")
     def handle_be_a_robot(self, message):
@@ -80,3 +92,9 @@ class FacesAndPicturesSkill(OVOSSkill):
     def handle_be_yourself(self, message):
         _own_face(self)
         self.speak_dialog("say_3")
+
+    @intent_handler("take_a_picture_of_me.intent")
+    def handle_take_a_picture_of_me(self, message):
+        self.speak_dialog("say_4")
+        _camera_show(self)
+        self.speak_dialog("say_5")

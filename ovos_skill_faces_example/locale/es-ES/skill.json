@@ -1,9 +1,10 @@
 {
   "name": "Faces and pictures",
-  "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen.",
+  "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it.",
   "examples": [
     "sé un robot",
     "enséñame una estrella",
-    "sé tú mismo"
+    "sé tú mismo",
+    "hazme una foto"
   ]
 }

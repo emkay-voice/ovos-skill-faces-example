@@ -1,3 +1,4 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sois un robot","lang":"fr-FR","intent_label":"be_a_robot.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"montre-moi une étoile","lang":"fr-FR","intent_label":"show_me_a_star.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sois toi-même","lang":"fr-FR","intent_label":"be_yourself.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"prends une photo de moi","lang":"fr-FR","intent_label":"take_a_picture_of_me.intent"}

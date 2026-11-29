@@ -1,12 +1,13 @@
 # Faces and pictures
 
-Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen.
+Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it.
 
 ## Say
 
 - “be a robot”
 - “show me a star”
 - “be yourself”
+- “take a picture of me”
 
 ## Made with Emkay Blocks
 
