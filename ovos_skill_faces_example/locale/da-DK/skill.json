@@ -6,5 +6,6 @@
     "vis mig en stjerne",
     "vær dig selv",
     "tag et billede af mig"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-faces-example/main/icon.png"
 }

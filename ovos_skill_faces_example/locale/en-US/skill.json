@@ -6,5 +6,6 @@
     "show me a star",
     "be yourself",
     "take a picture of me"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-faces-example/main/icon.png"
 }

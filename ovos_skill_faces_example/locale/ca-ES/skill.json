@@ -6,5 +6,6 @@
     "mostra'm una estrella",
     "sigues tu mateix",
     "fes-me una foto"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-faces-example/main/icon.png"
 }
