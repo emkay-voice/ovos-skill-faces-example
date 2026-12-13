@@ -1,12 +1,14 @@
 # <img src='icon.svg' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Faces and pictures
 
-Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it.
+Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all.
 
 ## Say
 
 - “be a robot”
 - “show me a star”
+- “be a monster”
 - “be yourself”
+- “let me choose your face”
 - “take a picture of me”
 
 ## Made with Emkay Blocks
