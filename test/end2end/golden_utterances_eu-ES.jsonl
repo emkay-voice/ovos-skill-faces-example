@@ -4,3 +4,4 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"izan zu zeu","lang":"eu-ES","intent_label":"be_yourself.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"utzi zure aurpegia aukeratzen","lang":"eu-ES","intent_label":"let_me_choose_your_face.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"atera iezadazu argazki bat","lang":"eu-ES","intent_label":"take_a_picture_of_me.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"egin keinu barregarri bat","lang":"eu-ES","intent_label":"make_a_funny_face.intent"}

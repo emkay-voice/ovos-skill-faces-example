@@ -4,3 +4,4 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"wees jezelf","lang":"nl-NL","intent_label":"be_yourself.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"laat mij je gezicht kiezen","lang":"nl-NL","intent_label":"let_me_choose_your_face.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"maak een foto van mij","lang":"nl-NL","intent_label":"take_a_picture_of_me.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"trek een gek gezicht","lang":"nl-NL","intent_label":"make_a_funny_face.intent"}

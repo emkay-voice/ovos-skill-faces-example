@@ -4,3 +4,4 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sê tu próprio","lang":"pt-PT","intent_label":"be_yourself.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"deixa-me escolher a tua cara","lang":"pt-PT","intent_label":"let_me_choose_your_face.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"tira-me uma fotografia","lang":"pt-PT","intent_label":"take_a_picture_of_me.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"faz uma careta","lang":"pt-PT","intent_label":"make_a_funny_face.intent"}

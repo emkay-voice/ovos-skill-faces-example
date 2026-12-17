@@ -2,7 +2,7 @@
  "emkayBlocks": 1,
  "title": "Faces and pictures",
  "author": "emkay-voice",
- "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all.",
+ "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all. “Make a funny face” is an expression of its own, made of steps.",
  "langs": [
   "en-US",
   "da-DK",
@@ -56,6 +56,24 @@
             "data": "{\"en-US\": \"Beep boop. I am a robot now.\", \"da-DK\": \"Bip bop. Nu er jeg en robot.\", \"de-DE\": \"Piep piep. Jetzt bin ich ein Roboter.\", \"nl-NL\": \"Piep boep. Nu ben ik een robot.\", \"fr-FR\": \"Bip bip. Maintenant, je suis un robot.\", \"es-ES\": \"Bip bup. Ahora soy un robot.\", \"it-IT\": \"Bip bop. Adesso sono un robot.\", \"pt-BR\": \"Bip bop. Agora sou um robô.\", \"pt-PT\": \"Bip bop. Agora sou um robô.\", \"ca-ES\": \"Bip bop. Ara soc un robot.\", \"gl-ES\": \"Bip bop. Agora son un robot.\", \"eu-ES\": \"Bip bop. Orain robot bat naiz.\"}",
             "fields": {
              "TEXT": "Beep boop. I am a robot now."
+            },
+            "next": {
+             "block": {
+              "type": "emkay_face_expression",
+              "fields": {
+               "NAME": "happy"
+              },
+              "inputs": {
+               "SECS": {
+                "shadow": {
+                 "type": "math_number",
+                 "fields": {
+                  "NUM": 2
+                 }
+                }
+               }
+              }
+             }
             }
            }
           }
@@ -215,8 +233,7 @@
         "fields": {
          "EYES": "pixel",
          "MOUTH": "bars",
-         "SIZE": "large",
-         "BACKDROP": "none"
+         "SIZE": "large"
         },
         "next": {
          "block": {
@@ -264,6 +281,128 @@
         "next": {
          "block": {
           "type": "emkay_face_picker"
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_when_said",
+     "x": 930,
+     "y": 330,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "data": "{\"en-US\": \"make a funny face\", \"da-DK\": \"lav en sjov grimasse\", \"de-DE\": \"schneide eine grimasse\", \"nl-NL\": \"trek een gek gezicht\", \"fr-FR\": \"fais une grimace\", \"es-ES\": \"pon una cara graciosa\", \"it-IT\": \"fai una faccia buffa\", \"pt-BR\": \"faça uma careta\", \"pt-PT\": \"faz uma careta\", \"ca-ES\": \"fes una ganyota\", \"gl-ES\": \"fai unha careta\", \"eu-ES\": \"egin keinu barregarri bat\"}",
+        "fields": {
+         "TEXT": "make a funny face"
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "emkay_face_steps",
+        "inputs": {
+         "STEPS": {
+          "block": {
+           "type": "emkay_face_expression",
+           "fields": {
+            "NAME": "cross-eyed"
+           },
+           "inputs": {
+            "SECS": {
+             "shadow": {
+              "type": "math_number",
+              "fields": {
+               "NUM": 1
+              }
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "emkay_face_expression",
+             "fields": {
+              "NAME": "eye-roll"
+             },
+             "inputs": {
+              "SECS": {
+               "shadow": {
+                "type": "math_number",
+                "fields": {
+                 "NUM": 1
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "emkay_face_expression",
+               "fields": {
+                "NAME": "crazy"
+               },
+               "inputs": {
+                "SECS": {
+                 "shadow": {
+                  "type": "math_number",
+                  "fields": {
+                   "NUM": 1.5
+                  }
+                 }
+                }
+               },
+               "next": {
+                "block": {
+                 "type": "emkay_face_expression",
+                 "fields": {
+                  "NAME": "wink"
+                 },
+                 "inputs": {
+                  "SECS": {
+                   "shadow": {
+                    "type": "math_number",
+                    "fields": {
+                     "NUM": 1
+                    }
+                   }
+                  }
+                 },
+                 "next": {
+                  "block": {
+                   "type": "emkay_face_expression",
+                   "fields": {
+                    "NAME": "laughing"
+                   },
+                   "inputs": {
+                    "SECS": {
+                     "shadow": {
+                      "type": "math_number",
+                      "fields": {
+                       "NUM": 2
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "data": "{\"en-US\": \"Hehe! Did that make you laugh?\", \"da-DK\": \"Hehe! Fik du et grin?\", \"de-DE\": \"Hehe! Musstest du lachen?\", \"nl-NL\": \"Hihi! Moest je lachen?\", \"fr-FR\": \"Héhé ! Ça t'a fait rire ?\", \"es-ES\": \"¡Jeje! ¿Te has reído?\", \"it-IT\": \"Ehehe! Ti ho fatto ridere?\", \"pt-BR\": \"Hehe! Te fiz rir?\", \"pt-PT\": \"Hehe! Fiz-te rir?\", \"ca-ES\": \"Je je! T'he fet riure?\", \"gl-ES\": \"Je je! Fíxente rir?\", \"eu-ES\": \"Je je! Barre eragin dizut?\"}",
+          "fields": {
+           "TEXT": "Hehe! Did that make you laugh?"
+          }
          }
         }
        }

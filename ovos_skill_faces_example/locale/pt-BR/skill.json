@@ -1,13 +1,14 @@
 {
   "name": "Faces and pictures",
-  "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all.",
+  "description": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all. “Make a funny face” is an expression of its own, made of steps.",
   "examples": [
     "seja um robô",
     "me mostre uma estrela",
     "seja um monstro",
     "seja você mesmo",
     "me deixe escolher seu rosto",
-    "tire uma foto minha"
+    "tire uma foto minha",
+    "faça uma careta"
   ],
   "icon": "icon.svg"
 }
