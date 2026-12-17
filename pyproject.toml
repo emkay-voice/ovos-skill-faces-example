@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ovos-skill-faces-example"
 version = "0.1.0"
-description = "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all. “Make a funny face” is an expression of its own, made of steps."
+description = "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen. “Take a picture of me” takes one with the camera and shows it. “Be a monster” builds a face from parts, in colours of its own, and “let me choose your face” shows them all. “Make a funny face” is an expression of its own, made of steps. “Be a dragon” is a face of its own, kept in the skill."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-faces-example/m
 packages = ["ovos_skill_faces_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_faces_example = ["locale/**/*"]
+ovos_skill_faces_example = ["locale/**/*", "media/*", "faces/*", "*.json"]

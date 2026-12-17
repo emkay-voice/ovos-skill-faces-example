@@ -1,0 +1,52 @@
+{
+ "format": "ovos-face/1",
+ "name": "dragon",
+ "title": "Dragon",
+ "author": "Emkay Blocks",
+ "eyes": "visor",
+ "mouth": "grille",
+ "layout": {
+  "full": {
+   "eyes": [
+    {
+     "x": 127.5,
+     "y": 252.5,
+     "r": 87.193
+    },
+    {
+     "x": 352.5,
+     "y": 252.5,
+     "r": 87.193
+    }
+   ],
+   "mouth": {
+    "x": 240,
+    "y": 461.25,
+    "w": 437.5
+   }
+  }
+ },
+ "box": {
+  "x": 0,
+  "y": 130,
+  "w": 480,
+  "h": 470
+ },
+ "badge": {
+  "shape": "rounded",
+  "centre": [
+   240,
+   310
+  ],
+  "radius": 320,
+  "corner": 120
+ },
+ "palette": {
+  "eye": "#4CDB6A",
+  "eyeDim": "#1E572A",
+  "accent": "#4CDB6A",
+  "led": "#4CDB6A",
+  "mouth": "#FF9A2E",
+  "matrix": "#FF9A2E"
+ }
+}

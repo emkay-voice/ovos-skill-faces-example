@@ -120,6 +120,29 @@ def _own_face(skill):
         del skill._face_before
 
 
+def _face_mine(skill, name):
+    """Give Emkay one of the skill's own faces (faces/<name>.json, an ovos-face/1 pack) – ovos.face.set with the pack. The face it had is kept for *own face*."""
+    import json
+    import time
+    from pathlib import Path
+    from ovos_bus_client.message import Message
+    path = Path(__file__).parent / "faces" / f"{name}.json"
+    if not path.exists():
+        skill.log.warning(f"no face {name!r}: make it with a *my own face* block")
+        return
+    if not hasattr(skill, "_face_before"):
+        state = skill.bus.wait_for_response(Message("ovos.face.get"), "ovos.face.state", timeout=2)
+        current = state.data if state else {}
+        skill._face_before = ({"pack": current["pack"]} if current.get("pack") else
+                              {k: current[k] for k in ("preset", "eyes", "mouth", "mouthSize", "colours") if current.get(k)})
+    # Emkay keeps every face change for the next start: at most two a second, so a loop can't wear out its settings
+    wait = getattr(skill, "_face_at", 0) + 0.5 - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    skill._face_at = time.monotonic()
+    skill.bus.emit(Message("ovos.face.set", {"pack": json.loads(path.read_text())}))
+
+
 def _face_picker(skill):
     """Open the screen's face picker, to choose Emkay's face (ovos.face.picker)."""
     from ovos_bus_client.message import Message
@@ -173,16 +196,22 @@ class FacesAndPicturesSkill(OVOSSkill):
         _own_face(self)
         self.speak_dialog("say_4")
 
+    @intent_handler("be_a_dragon.intent")
+    def handle_be_a_dragon(self, message):
+        _face_mine(self, "dragon")
+        _face_expression(self, "evil", 2)
+        self.speak_dialog("say_5")
+
     @intent_handler("let_me_choose_your_face.intent")
     def handle_let_me_choose_your_face(self, message):
-        self.speak_dialog("say_5")
+        self.speak_dialog("say_6")
         _face_picker(self)
 
     @intent_handler("take_a_picture_of_me.intent")
     def handle_take_a_picture_of_me(self, message):
-        self.speak_dialog("say_6")
-        _camera_show(self)
         self.speak_dialog("say_7")
+        _camera_show(self)
+        self.speak_dialog("say_8")
 
     @intent_handler("make_a_funny_face.intent")
     def handle_make_a_funny_face(self, message):
@@ -194,4 +223,4 @@ class FacesAndPicturesSkill(OVOSSkill):
         _face_expression(self, "laughing", 2)
         _face_steps(self, self._face_steps_building)
         self._face_steps_building = None
-        self.speak_dialog("say_8")
+        self.speak_dialog("say_9")

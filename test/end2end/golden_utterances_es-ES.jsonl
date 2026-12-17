@@ -2,6 +2,7 @@
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"enséñame una estrella","lang":"es-ES","intent_label":"show_me_a_star.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sé un monstruo","lang":"es-ES","intent_label":"be_a_monster.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sé tú mismo","lang":"es-ES","intent_label":"be_yourself.intent"}
+{"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"sé un dragón","lang":"es-ES","intent_label":"be_a_dragon.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"déjame elegir tu cara","lang":"es-ES","intent_label":"let_me_choose_your_face.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"hazme una foto","lang":"es-ES","intent_label":"take_a_picture_of_me.intent"}
 {"skill_id":"ovos-skill-faces-example.emkay-voice","utterance":"pon una cara graciosa","lang":"es-ES","intent_label":"make_a_funny_face.intent"}
