@@ -1,0 +1,25 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.face.expression":
+    when: "an expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps"
+  "ovos.face.get":
+    when: "give Emkay another face (and colours) – on the screen (ovos.face.set). The face it had is kept for *own face*"
+    reply: "ovos.face.state"
+  "ovos.face.picker":
+    when: "open the screen's face picker, to choose Emkay's face (ovos.face.picker)"
+  "ovos.face.set":
+    when: "give Emkay another face (and colours) – on the screen (ovos.face.set). The face it had is kept for *own face*"
+  "ovos.midi.events":
+    when: "play a sound from the little library, and wait while it sounds – on Emkay's synth (ovos-phal-plugin-midi)"
+  "ovos.phal.camera.get":
+    when: "take a picture with the device's camera and show it on the screen"
+    reply: "ovos.phal.camera.get.response"
+
+listens:
+  "ovos.face.state":
+    does: "the answer to ovos.face.get"
+  "ovos.phal.camera.get.response":
+    does: "the answer to ovos.phal.camera.get"
